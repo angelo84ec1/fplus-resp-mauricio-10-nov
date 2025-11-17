@@ -1,0 +1,67 @@
+# Dependencies
+**/node_modules/
+node_modules/
+
+# Python
+**/__pycache__/
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual environments
+**/venv/
+**/myenv/
+**/env/
+**/ENV/
+venv/
+myenv/
+env/
+
+# Django
+*.log
+**/db.sqlite3
+db.sqlite3
+db.sqlite3-journal
+**/staticfiles/
+**/media/
+
+# Environment variables
+**/.env
+**/.env.*
+**/*.env
+.env
+.env.*
+*.env
+.env.ml
+.env.back
+
+# Build outputs
+**/.nuxt/
+**/.output/
+**/dist/
+**/.cache/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Package locks (opcional, pero recomendado para evitar conflictos)
+**/package-lock.json
+
+# Next.js
+**/.next/
+.next/
+**/out/
+**/.next/cache/
+
+# Build files grandes
+**/*.pack

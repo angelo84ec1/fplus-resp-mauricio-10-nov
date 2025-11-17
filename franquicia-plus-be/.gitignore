@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.pyc
+
+# Virtual environments
+venv/
+myenv/
+env/
+ENV/
+
+# Django
+*.log
+db.sqlite3
+db.sqlite3-journal
+static/
+staticfiles/
+media/
+
+# Environment variables
+.env
+.env.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archivos con credenciales
+.env.ml
+.env.back
+FranquiciaPlusBE/.env.ml
+FranquiciaPlusBE/.env.back
+# Archivos de entorno
+.env
+.env.*
+*.env
+.env.ml
+.env.back
+
+# Configuraciones locales
+FranquiciaPlusBE/.env*
